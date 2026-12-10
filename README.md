@@ -2,6 +2,8 @@
 
 A tiny process monitor for old Android phones. Written in plain Java 6 with no libraries and no permissions, and built to run on **Android 2.3.x** (Gingerbread).
 
+![screenshot](https://github.com/volegnar/perfmon/blob/main/SC20261210-135412.png?raw=true)
+
 ## Features
 
 - System CPU and RAM usage in the top bar
