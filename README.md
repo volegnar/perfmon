@@ -33,5 +33,5 @@ I used AIDE version 3.2.200108 to compile the apk
 Developed and tested on Android 2.3.6. Android 5.1 and later only report your own app's processes, and Android 8 and later also block access to `/proc`, so the app is meant for older devices.
 
 ## Additional
-- Icon made by ChatGPT, idea by me
+- Icon made with ChatGPT, idea by me
 - Code and README improved by Claude
